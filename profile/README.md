@@ -16,7 +16,5 @@ $ # stuck? ask. someone's definitely still awake
 
 <div align="center">
   <br>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,git,linux,vscode&theme=dark" alt="tools we use" />
-  <br><br>
   <sub>made in lecture halls, libraries and way too many late night calls</sub>
 </div>
